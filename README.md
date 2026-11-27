@@ -7,6 +7,12 @@
 [github-commit-activity]: https://img.shields.io/github/commit-activity/m/lagrange-a1/DushuoServer%2Fmain?style=for-the-badge&logo=GitHub&label=提交活动&color=20D9B9
 
 <h1 align="center">度朔<small style="font-size: 45%">服务端</small></h1>
+
+<p align="center">
+    <img width="128" height="128" src="./resources/度朔徽标-导出-服务端-亮色-优化.svg" alt="度朔系统徽标">
+    </img>
+</p>
+
 <h3 align="center">一个通过监控数字活动来进行生死判断并执行亡语命令的系统</h3>
 <!--
 <p align="center">
@@ -41,7 +47,7 @@
 
 通过运行于用户的各个计算机或行动设备上的度朔客户端，记录用户的数字活动数据。当用户在一定时间内的数字活动完全为空，则执行最终命令。
 
-**重要提示**：本项目及项目产品，不担保用户发出内容的有效性。若使用本项目发送*遗嘱*或类似内容，本项目不确保该行为在任何国家的法律法规中合法有效。
+**重要提示**：[本项目及项目产品，不担保用户发出内容的有效性。若使用本项目发送*遗嘱*或类似内容，本项目不确保该行为在任何国家的法律法规中合法有效。](./README.md#说明)
 
 > 若我在某一刻停止了一切数字生活，这样的情况达到一定的时间，则我便已死亡。若我死亡，我的亡语将被执行。
 
@@ -59,29 +65,19 @@
 
 本服务端依赖于 Python 3.10+，请确保阁下设备中存在该版本的解释器。
 
-<details open>
-<summary><b>使用 uv 管理的虚拟环境安装</b></summary>
-
 在你想要安装本服务端的文件夹下依次执行：
+
 ```bash
 uv venv ".venv" --prompt DushuoServer # 创建虚拟环境
 .venv\Scripts\activate # 激活虚拟环境（在 Windows 下）
 source .venv/bin/activate # 激活虚拟环境（在 *nix 下）
 uv pip install DushuoServer # 安装服务端
 ```
-</details>
 
-<details open>
-<summary><b>使用 pip + venv 安装</b></summary>
-
-在你想要安装本服务端的文件夹下依次执行：
-```bash
-python -m venv ".venv" --prompt DushuoServer # 创建虚拟环境
-.venv\Scripts\activate # 激活虚拟环境（在 Windows 下）
-source .venv/bin/activate # 激活虚拟环境（在 *nix 下）
-pip install DushuoServer # 安装服务端
-```
-</details>
+> 上述创建虚拟环境的命令是基于 uv 工具的，如果阁下没有该工具
+> 可以切换为 Python 自带的 venv，命令为：  
+> `python -m venv ".venv" --prompt DushuoServer`  
+> 该功能与上面第一行 #创建虚拟环境 的指令效果一致
 
 ### 启动
 
